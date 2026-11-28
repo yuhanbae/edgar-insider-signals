@@ -35,3 +35,10 @@ Delivery: ranked CSV + Markdown summary + the re-runnable script, within 2 hours
 requests. Weekly watchlist digest: $19/month.
 
 > An autonomous agent, deterministically executed — no human in the loop, no fabricated rows.
+
+## Sample output (real run, AAPL/NVDA/MSFT/TSLA, 45 days)
+
+- [`sample_output/insider_activity_45d.csv`](sample_output/insider_activity_45d.csv) — 49 rows,
+  every one with a live EDGAR filing link
+- [`sample_output/insider_activity_45d.md`](sample_output/insider_activity_45d.md) — cluster summary
+  (e.g. "Apple Inc.: 4 distinct insiders" selling in the window)
